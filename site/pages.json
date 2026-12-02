@@ -44,7 +44,7 @@
     "path": "/blog/tag",
     "out": "blog/tag/index.html",
     "dir": "blog-tag",
-    "status": "published",
+    "status": "draft",
     "seo": {
       "ogImage": null,
       "noindex": true
