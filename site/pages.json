@@ -1,7 +1,7 @@
 [
   {
     "slug": "home",
-    "title": "Home",
+    "title": "Home-3",
     "description": "New and used trucks, service and parts from a dealer you can trust.",
     "path": "/",
     "out": "index.html",
@@ -9,7 +9,8 @@
     "status": "draft",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": []
     },
     "templates": {
       "header": null,
