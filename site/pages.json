@@ -10,7 +10,8 @@
     "seo": {
       "ogImage": null,
       "noindex": false,
-      "keywords": []
+      "keywords": [],
+      "title": "Abcd"
     },
     "templates": {
       "header": null,
